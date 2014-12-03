@@ -6,7 +6,6 @@ Grab a prebuilt binary for your platform from [the releases](https://github.com/
 # Usage Guide
 
 ## Linux
-
 ```
 g++ <source-file.cpp> -DWEBRTC_POSIX -I<webrtcbuilds-folder>/include -L<webrtcbuilds-folder>/lib/Release 
 -lwebrtc_full $(pkg-config nss --libs) -lpthread -lrt
