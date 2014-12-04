@@ -4,10 +4,10 @@ Welcome to webrtcbuilds!
 Grab a prebuilt binary for your platform from [the releases](https://github.com/vsimon/webrtcbuilds/releases) and unzip it.
 
 # Usage Guide
-
+For example, to compile a simple application, you could run the following command:
 ## Linux
 ```
-g++ <source-file.cpp> -DWEBRTC_POSIX -I<webrtcbuilds-folder>/include -L<webrtcbuilds-folder>/lib/Release 
+g++ -o test test.c -DWEBRTC_POSIX -I<webrtcbuilds-folder>/include -L<webrtcbuilds-folder>/lib/Release 
 -lwebrtc_full $(pkg-config nss --libs) -lpthread -lrt
 ```
-where \<source-file.cpp\> is the application's source code file(s) and \<webrtcbuilds-folder\> is the extracted folder from the installation step.
+where \<webrtcbuilds-folder\> is the extracted folder from the installation step.
