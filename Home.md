@@ -11,7 +11,7 @@ g++ -o test test.c -DWEBRTC_POSIX -I<webrtcbuilds-folder>/include -L<webrtcbuild
 -lwebrtc_full $(pkg-config nss --libs) -lpthread -lrt
 ```
 and coming soon...
-```
-g++ -o test test.c $(pkg-config --cflags --libs --define-variable=prefix=<webrtcbuilds-folder> libwebrtc_full)
-```
+
+`g++ -o test test.c $(pkg-config --cflags --libs --define-variable=prefix=<webrtcbuilds-folder> libwebrtc_full)`
+
 where \<webrtcbuilds-folder\> is the extracted folder from the installation step.
