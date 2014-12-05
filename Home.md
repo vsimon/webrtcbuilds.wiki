@@ -1,7 +1,7 @@
 # Installation
 Grab a prebuilt binary for your platform from [the releases](https://github.com/vsimon/webrtcbuilds/releases) and unzip it.
 
-# Usage Guide
+# Usage
 To compile a simple application, run the following command:
 ## Linux
 `$ export PKG_CONFIG_PATH=<webrtcbuilds-folder>/lib/Release/pkgconfig`
