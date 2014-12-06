@@ -1,5 +1,5 @@
 # Installation
-Grab a prebuilt binary for your platform from [the releases](https://github.com/vsimon/webrtcbuilds/releases) and unzip it.
+Grab a prebuilt binary for your platform from [releases](https://github.com/vsimon/webrtcbuilds/releases) and unzip it.
 
 # Usage
 To compile a simple application, run the following command:
