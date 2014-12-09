@@ -1,11 +1,18 @@
 # Installation
 Grab a prebuilt binary for your platform from [releases](https://github.com/vsimon/webrtcbuilds/releases) and unzip it.
 
+*The Windows releases are built with Visual C++ 2013.*
+
 # Usage
 To compile a simple application, run the following command(s):
+
 ## Linux
 `$ export PKG_CONFIG_PATH=<webrtcbuilds-folder>/lib/Release/pkgconfig`
 
 `$ g++ -o test test.cpp $(pkg-config --cflags --libs --define-variable=prefix=<webrtcbuilds-folder> libwebrtc_full)`
+
+## Windows
+`cl.exe test.cpp /DWEBRTC_WIN /I<webrtcbuilds-folder>\include /link <webrtcbuilds-folder>\lib\Release\webrtc_full.lib advapi32.lib winmm.lib ws2_32.lib
+`
 
 where \<webrtcbuilds-folder\> is the extracted folder from the installation step.
