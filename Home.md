@@ -12,7 +12,7 @@ To compile a simple application, run the following command(s):
 `$ g++ -o test test.cpp $(pkg-config --cflags --libs --define-variable=prefix=<webrtcbuilds-folder> libwebrtc_full)`
 
 ## Windows
-`cl.exe test.cpp /DWEBRTC_WIN /I<webrtcbuilds-folder>\include /link <webrtcbuilds-folder>\lib\Release\webrtc_full.lib advapi32.lib winmm.lib ws2_32.lib
+`cl.exe test.cpp /DWEBRTC_WIN /I<webrtcbuilds-folder>\include /link <webrtcbuilds-folder>\lib\Release\webrtc_full.lib advapi32.lib secur32.lib winmm.lib ws2_32.lib
 `
 
 where \<webrtcbuilds-folder\> is the extracted folder from the installation step.
