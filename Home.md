@@ -13,7 +13,8 @@ Grab a prebuilt binary package for your platform from [releases](https://github.
     ├── Debug
     │   └── <webrtc library files>
     └── Release
-        └── <webrtc library files>
+    │   └── <webrtc library files>
+    ├── ... 
 ```
 
 # Usage
