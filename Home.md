@@ -1,5 +1,18 @@
+# Packaging
+```
+├── bin
+│   └── <webrtc programs>
+├── include
+│   └── <webrtc include files>
+└── lib
+    ├── Debug
+    │   └── <webrtc library files>
+    └── Release
+        └── <webrtc library files>
+```
+
 # Installation
-Grab a prebuilt binary for your platform from [releases](https://github.com/vsimon/webrtcbuilds/releases) and extract it.
+Grab a prebuilt binary package for your platform from [releases](https://github.com/vsimon/webrtcbuilds/releases) and extract it.
 
 *The Windows releases are built with Visual C++ 2013.*
 
