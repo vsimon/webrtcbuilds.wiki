@@ -30,7 +30,7 @@ To compile a simple application, run the following command(s):
 `
 
 ### OSX ###
-`clang++ -o test test.cpp -DWEBRTC_POSIX -I<webrtcbuilds-folder>/include -L<webrtcbuilds-folder>/lib/Release -lwebrtc_full -stdlib=libstdc++ -framework CoreFoundation -framework Carbon -framework Foundation
+`clang++ -o test test.cpp -DWEBRTC_POSIX -I<webrtcbuilds-folder>/include -L<webrtcbuilds-folder>/lib/Release -lwebrtc_full -stdlib=libstdc++ -std=gnu++0x -framework CoreFoundation -framework Carbon -framework Foundation
 `
 
 where \<webrtcbuilds-folder\> is the extracted folder from the installation step.
