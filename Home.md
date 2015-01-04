@@ -1,7 +1,7 @@
 # Installation
 Grab a prebuilt binary package for your platform from [releases](https://github.com/vsimon/webrtcbuilds/releases) and extract it.
 
-*The Windows releases are built with Visual C++ 2013.*
+*The Windows releases are built with Visual Studio 2013 Community Edition.*
 
 # Package Contents
 ```
