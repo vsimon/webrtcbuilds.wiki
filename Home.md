@@ -1,3 +1,8 @@
+As of Mar 26, 2015, WebRTC officially transitioned from an SVN to git repository. The new git repository has been re-mirrored for this project, so any previous checkouts/forks may have problems pulling from the latest. Sorry for any trouble this may cause.
+
+# Versioning
+Versioning is done by tagging each commit by its Cr-Commit-Position revision number in the log description. The package name contains both the revision number and SHA for that revision number.
+
 # Installation
 Grab a prebuilt binary package for your platform from [releases](https://github.com/vsimon/webrtcbuilds/releases) and extract it.
 
