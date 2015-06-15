@@ -4,9 +4,9 @@ For the purposes of webrtcbuilds, versions are tagged by each commit's 'Cr-Commi
 # Installation
 Grab a prebuilt binary package for your platform from [releases](https://github.com/vsimon/webrtcbuilds/releases) and extract it.
 
-*The Windows releases are built with Visual Studio 2013 Community Edition.*
-*The Linux releases are built on Ubuntu 12.04 LTS Server Edition 64 bit.*
-*The Android releases started on Jun 14 2015 and are still experimental.*
+*The Windows releases are built with Visual Studio 2013 Community Edition.*  
+*The Linux releases are built on Ubuntu 12.04 LTS Server Edition 64 bit.*  
+*The Android releases started on Jun 14 2015 and are still experimental.*  
 
 # Package Contents
 ```
