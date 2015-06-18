@@ -42,7 +42,8 @@ Otherwise to compile a simple application, run the following command(s):
 ### OS X ###
     clang++ -o test test.cpp \
       -DWEBRTC_POSIX -DWEBRTC_MAC \
-      -stdlib=libstdc++ \
+      -std=c++11 -stdlib=libstdc++ \
+      -framework CoreFoundation -framework Foundation -framework Carbon \
       -I$WEBRTCBUILDS_FOLDER/include \
       $WEBRTCBUILDS_FOLDER/lib/Release/libwebrtc_full.a
 
