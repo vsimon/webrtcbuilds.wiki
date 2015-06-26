@@ -1,3 +1,5 @@
+[![Build Status](https://travis-ci.org/vsimon/webrtcbuilds-builder.svg?branch=master)](https://travis-ci.org/vsimon/webrtcbuilds-builder)
+
 # Versioning
 For the purposes of webrtcbuilds, versions are tagged by each commit's 'Cr-Commit-Position' revision number. The 'Cr-Commit-Position' revision number is found in the commit's log description. The release package name contains both the revision number and SHA of a particular tagged version i.e. **`webrtcbuilds-<REV>-<SHA>-linux64`**.
 
