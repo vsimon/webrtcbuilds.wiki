@@ -50,7 +50,3 @@ Otherwise to compile a simple application, run the following command(s):
       $WEBRTCBUILDS_FOLDER/lib/Release/libwebrtc_full.a
 
 where `$WEBRTCBUILDS_FOLDER` is the extracted folder from the installation step.
-
-# How does webrtcbuilds get built?
-
-See [vsimon/webrtcbuilds-builder](https://github.com/vsimon/webrtcbuilds-builder).
