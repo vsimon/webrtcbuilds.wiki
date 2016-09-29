@@ -1,13 +1,9 @@
 # Versioning
-For the purposes of webrtcbuilds, versions are tagged by each commit's 'Cr-Commit-Position' revision number. The 'Cr-Commit-Position' revision number is found in the commit's log description. The release package name contains both the revision number and SHA of a particular tagged version i.e. **`webrtcbuilds-<REV>-<SHA>-linux64`**.
-
-*The Windows releases are built with Visual Studio 2013 Community Edition.*  
-*The Linux releases are built on Ubuntu 12.04 LTS Server Edition 64 bit.*  
-*The Android releases started on Jun 14 2015 and are still experimental.*  
+For the purposes of webrtcbuilds, versions are tagged by each commit's 'Cr-Commit-Position' revision number. The 'Cr-Commit-Position' revision number is found in the commit's log description. The release package name contains both the revision number and SHA of a particular tagged version as well as the target OS and CPU i.e. **`webrtcbuilds-<rev>-<sha>-<target-os>-<target-cpu>`**.
 
 # Package Contents
 ```
-webrtcbuilds-<REV>-<SHA>-<platform>
+webrtcbuilds-<rev>-<sha>-<target-os>-<target-cpu>
 |
 ├── bin
 │   └── <webrtc programs>
