@@ -1,4 +1,4 @@
-This example shows how to build the peerconnection [server](https://github.com/vsimon/webrtcbuilds/tree/master/talk/examples/peerconnection/server) and the [client](https://github.com/vsimon/webrtcbuilds/tree/master/talk/examples/peerconnection/client) examples with webrtcbuilds. Using `$WEBRTCBUILDS_FOLDER` to designate the extracted package folder. The peerconnection example can be fully built only on Linux and Windows. 
+This example shows how to build the peerconnection [server](https://chromium.googlesource.com/external/webrtc/+/master/webrtc/examples/peerconnection/server) and the [client](https://chromium.googlesource.com/external/webrtc/+/master/webrtc/examples/peerconnection/client) examples with webrtcbuilds. Using `$WEBRTCBUILDS_FOLDER` to designate the extracted package folder. The peerconnection example can be fully built only on Linux and Windows. 
 
 ### Linux ###
 
